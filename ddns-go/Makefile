@@ -26,7 +26,7 @@ GO_PKG_LDFLAGS_X:=main.Version=$(PKG_VERSION)
 include $(INCLUDE_DIR)/package.mk
 include $(TOPDIR)/feeds/packages/lang/golang/golang-package.mk
 
-PKG_CONFIG_DEPENDS:=CONFIG_OPENWRT_SYSTEMD
+PKG_CONFIG_DEPENDS+=CONFIG_OPENWRT_SYSTEMD
 
 define Package/ddns-go
   SECTION:=net
